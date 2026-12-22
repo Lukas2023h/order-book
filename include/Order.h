@@ -5,7 +5,7 @@
 #ifndef ORDER_BOOK_ORDER_H
 #define ORDER_BOOK_ORDER_H
 
-#include <stdint.h>
+#include <cstdint>
 
 enum class OrderSide { BUY, SELL };
 
