@@ -1,3 +1,4 @@
+#include "include/Book.h"
 #include <cmath>
 #include <cstdint>
 #include <format>
@@ -5,24 +6,18 @@
 
 using namespace std;
 
-int64_t priceInTick(double price) {
-  return static_cast<int64_t>(llround(price * 100));
-}
-
-string tickInPrice(int64_t tick) {
-  constexpr int8_t divisor = 100;
-  int64_t whole = tick / divisor;
-  int64_t cents = tick % divisor;
-
-  return format("{}.{:02}", whole, cents);
-}
-
 int main() {
-  int64_t temp = priceInTick(0.53);
+  Book book1;
 
-  string temp2 = tickInPrice(102);
+  book1.addOrder(OrderSide::BUY, 100, 12);
+  book1.addOrder(OrderSide::BUY, 100, 25);
+  book1.addOrder(OrderSide::BUY, 10.32, 16);
+  book1.addOrder(OrderSide::BUY, 10.12, 12);
 
-  cout << temp << endl;
-  cout << temp2 << endl;
+  book1.addOrder(OrderSide::SELL, 100.3, 3);
+  book1.addOrder(OrderSide::SELL, 10.33, 100);
+  book1.addOrder(OrderSide::SELL, 10.03, 3);
+  book1.addOrder(OrderSide::SELL, 10.3, 1);
+
   return 0;
 }
