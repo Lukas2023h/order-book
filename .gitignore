@@ -1,0 +1,41 @@
+# Build-Ordner (CLion, CMake)
+cmake-build-*/
+build/
+out/
+
+# CMake-Artefakte, falls doch mal im Projektordner gebaut wird
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+CTestTestfile.cmake
+Testing/
+_deps/
+compile_commands.json
+CMakeUserPresets.json
+
+# Kompilierte Dateien
+*.o
+*.obj
+*.a
+*.so
+*.out
+*.exe
+
+# CLion / JetBrains (persönliche IDE-Einstellungen)
+.idea/
+
+# clangd / clang-tidy Cache
+.cache/
+
+# Profiling und Absturz-Dumps (Stufe 5: perf)
+perf.data
+perf.data.old
+core
+core.*
+vgcore.*
+
+# Editor- und System-Dateien
+*.swp
+*~
+.DS_Store
+.vscode/

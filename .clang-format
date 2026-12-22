@@ -1,0 +1,54 @@
+---
+Language: Cpp
+BasedOnStyle: LLVM
+Standard: c++20
+
+# Einrückung
+IndentWidth: 2
+TabWidth: 2
+UseTab: Never
+ContinuationIndentWidth: 4
+AccessModifierOffset: -2
+IndentCaseLabels: true
+NamespaceIndentation: None
+
+# Zeilenlänge
+ColumnLimit: 120
+
+# Klammern: { am Ende der Zeile
+BreakBeforeBraces: Attach
+# Setzt bei if/else/for/while automatisch { } (verhindert den while-Fehler)
+InsertBraces: true
+
+# Keine Einzeiler ohne Umbruch
+AllowShortIfStatementsOnASingleLine: Never
+AllowShortLoopsOnASingleLine: false
+AllowShortBlocksOnASingleLine: Never
+AllowShortFunctionsOnASingleLine: Inline
+AllowShortLambdasOnASingleLine: All
+
+# Pointer/Referenzen am Typ: int* p, const std::string& s
+PointerAlignment: Left
+ReferenceAlignment: Left
+
+# Konstruktor-Initialisierungsliste: eine Zeile pro Member, wenn zu lang
+BreakConstructorInitializers: BeforeColon
+PackConstructorInitializers: NextLine
+
+# Argumente: alle in eine Zeile oder jedes in eine eigene
+BinPackArguments: false
+BinPackParameters: false
+
+# Includes sortieren
+SortIncludes: CaseSensitive
+IncludeBlocks: Preserve
+
+# Leerzeilen
+MaxEmptyLinesToKeep: 1
+KeepEmptyLinesAtTheStartOfBlocks: false
+SeparateDefinitionBlocks: Always
+
+# Kommentare
+SpacesBeforeTrailingComments: 2
+ReflowComments: true
+...
